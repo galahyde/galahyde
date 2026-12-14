@@ -2,7 +2,7 @@
 <img align="center" src="https://github.com/user-attachments/assets/420f21c3-f852-42fd-82f0-7f860b2792c8"  width="385" height="183" alt="OUUCHIW"  />
 
 
- <br>  DION 7teen ᓚ₍ ^. .^₎ iwc  if stranger please <br>
+ <br>  DION 7teen ᓚ₍ ^. .^₎ please be patient with me! <br>
  ultrakill, overwatch, deadlock, eddsworld <br>
  often offtab or pretending I am <br>
  
@@ -13,6 +13,7 @@
  pls be blunt w me im <br>
  bad at getting hints <br>
  i might freeze up <br>
+ 
  
 
 <td>
