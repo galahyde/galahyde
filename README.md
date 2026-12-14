@@ -3,7 +3,7 @@
 
 
  <br>  ${{\color{#420b0b}\texttt{DION}}}$ 7teen ᓚ₍ ^. .^₎ ${{\color{#420b0b}\texttt{please be patient with me!}}}$ <br>
-  $\color{#420b0b}{ultrakill}}}$, overwatch, ${{\color{#420b0b}\texttt{deadlock}}}$, eddsworld <br>
+ ${{\color{#420b0b}\texttt{ultrakill}}}$, overwatch, ${{\color{#420b0b}\texttt{deadlock}}}$, eddsworld <br>
  often offtab ${{\color{#420b0b}\texttt{or}$ pretending I am <br>
  
  <table width="100" border="3" cellpadding="0" cellspacing="0" >
