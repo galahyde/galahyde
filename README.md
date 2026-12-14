@@ -3,16 +3,17 @@
 
 
  <br>  ${{\color{#420b0b}\texttt{DION}}}$ ${{\color{#821616}\texttt{7teen  }}}$ ᓚ₍ ^. .^₎ ${{\color{#420b0b}\texttt{please be patient with me!}}}$ <br>
- ${{\color{#420b0b}\texttt{ultrakill}}}$, ${{\color{#821616}\texttt{overwatch}}}$, ${{\color{#420b0b}\texttt{deadlock}}}$, ${{\color{#821616}\texttt{eddsworld}}}$ <br>
- ${{\color{#821616}\texttt{often offtab}}}$ ${{\color{#420b0b}\texttt{or}}}$ ${{\color{#821616}\texttt{pretending I am}}}$ <br>
+ ❤︎⁠ : ${{\color{#420b0b}\texttt{ultrakill}}}$, ${{\color{#821616}\texttt{overwatch}}}$, ${{\color{#420b0b}\texttt{deadlock}}}$, ${{\color{#821616}\texttt{eddsworld}}}$ <br>
+ ${{\color{#821616}\texttt{often offtab}}}$ ${{\color{#420b0b}\texttt{or}}}$ ${{\color{#821616}\texttt{pretending I am}}}$ ﹒★ ☆﹒ <br>
  
  <table width="100" border="3" cellpadding="0" cellspacing="0" >
 <tr>
 <td>
  ${{\color{#420b0b}\texttt{C+H, W2I freely}}}$ (˶˃ ᵕ ˂˶) <Br>
-${{\color{#420b0b}\texttt{pls be blunt w me im}}}$ <br>
-${{\color{#420b0b}\texttt{bad at getting hints}}}$ <br>
+${{\color{#821616}\texttt{pls be blunt w me im}}}$ <br>
+${{\color{#821616}\texttt{bad at getting hints}}}$, <br>
 ${{\color{#420b0b}\texttt{i might freeze up}}}$<br>
+${{\color{#420b0b}\texttt{if overwhelmed}}}$.
   
  
 
